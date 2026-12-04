@@ -1,6 +1,6 @@
 const store = document.querySelector(".store")
 
-const data = "my name is shradha shukla"
+const data = "my name is shukla roshan"
 let index = 0;
 
 function run(){
